@@ -220,6 +220,7 @@ theme = "Adwaita"
 
 "Print" = "spawn noctalia msg screenshot-region"
 "Mod+Shift+S" = "spawn noctalia msg screenshot-region"
+"Mod+Ctrl+Shift+S" = "spawn noctalia msg screenshot-window --annotate"
 
 # ==============================================================================
 # Layout
