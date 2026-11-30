@@ -71,6 +71,7 @@
         luciole.enable = true;
         niri.enable = true;
         umbriel.enable = true;
+        gpu-screen-recorder.enable = true;
         xwayland.enable = true;
         wireshark.enable = true;
         noctalia = {
