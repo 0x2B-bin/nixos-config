@@ -1,0 +1,86 @@
+[all_follow]
+nixpkgs = ["nixpkgs"]
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixos-unstable"
+
+[inputs.home-manager]
+url = "github:nix-community/home-manager"
+
+[inputs.import-tree]
+url = "github:vic/import-tree"
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+
+[inputs.nixos-hardware]
+url = "github:NixOS/nixos-hardware/master"
+
+[inputs.noctalia]
+url = "github:noctalia-dev/noctalia"
+exclude_follow = ["nixpkgs"]
+group = "noctalia-projects"
+
+[inputs.luciole]
+url = "github:noctalia-dev/luciole"
+group = "noctalia-projects"
+
+[inputs.noctalia-greeter]
+url = "github:noctalia-dev/noctalia-greeter"
+group = "noctalia-projects"
+
+[inputs.umbriel]
+url = "github:noctalia-dev/umbriel"
+exclude_follow = ["nixpkgs"]
+group = "noctalia-projects"
+
+[inputs.spicetify-nix]
+url = "github:Gerg-L/spicetify-nix"
+
+[inputs.sonora]
+url = "github:sonorahq/sonora"
+
+[inputs.zen-browser]
+url = "github:0xc000022070/zen-browser-flake"
+follows = { home-manager = "home-manager" }
+
+[inputs.sable-next]
+url = "git+https://git.sable.moe/SableClient/sable-next"
+
+[inputs.millennium]
+url = "github:SteamClientHomebrew/Millennium"
+dir = "packages/nix"
+
+[inputs.ufbt]
+url = "git+https://codeberg.org/0x2B/ufbt-nix.git"
+
+[inputs.flake-utils]
+url = "github:numtide/flake-utils"
+
+[inputs.miku-plymouth]
+url = "github:Thang1191/MikuPlymouth"
+follows = { utils = "flake-utils" }
+
+[inputs.pwngdb]
+url = "github:pwndbg/pwndbg"
+
+[inputs.hatsune-miku-cursors]
+url = "github:0x2B-bin/hatsune-miku-cursors-flake"
+
+[inputs.anicursors]
+url = "github:0x2B-bin/AniCursors"
+
+[inputs.grub-themes]
+url = "git+https://codeberg.org/0x2B/grub-themes-nix.git"
+
+[inputs.qylock]
+url = "github:0x2B-bin/qylock-flake"
+
+[inputs.auc-flake]
+url = "git+ssh://git@gitlab.com/animeuc/nixos-modules.git"
+
+[inputs.anisync]
+url = "git+https://codeberg.org/0x2B/anisync.git"
+
+[inputs.galmuri14]
+url = "git+ssh://git@github.com/0x2B-bin/galmuri14-nix.git"

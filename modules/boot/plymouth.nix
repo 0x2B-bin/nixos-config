@@ -2,7 +2,7 @@
   flake.nixosModules.plymouth =
     { pkgs, inputs, ... }:
     {
-      imports = [ inputs.mikuPlymouth.nixosModules.default ];
+      imports = [ inputs.miku-plymouth.nixosModules.default ];
 
       boot.plymouth = {
         enable = true;
