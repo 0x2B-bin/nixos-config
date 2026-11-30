@@ -31,6 +31,7 @@
         samba
         exfatprogs
         rsync
+        jq
         #self.packages."${pkgs.stdenv.hostPlatform.system}".fhs
         gcc
         gnumake

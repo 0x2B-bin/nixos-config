@@ -63,6 +63,21 @@
         "url": "ssh://git@gitlab.com/animeuc/nixos-modules.git"
       }
     },
+    "crane": {
+      "locked": {
+        "lastModified": 1793836618,
+        "narHash": "sha256-TREenflwEjxOSq292FYwbc3kEm7TDRtXCZRNWEdjBmg=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "79fd63528501446749c09f08cad486a58c7d173e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -520,10 +535,32 @@
         "qylock": "qylock",
         "sable-next": "sable-next",
         "snapsr": "snapsr",
+        "sonora": "sonora",
         "spicetify-nix": "spicetify-nix",
         "ufbt": "ufbt",
         "umbriel": "umbriel",
         "zen-browser": "zen-browser"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "sonora",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795689650,
+        "narHash": "sha256-gvke5rg5P9S2TAXdOASCqEPc/OdvPKaHIGoMlbYLJ/E=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "8771c4aba509d6efb8bf376fd8cb657cce52b013",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "sable-next": {
@@ -563,6 +600,28 @@
       "original": {
         "owner": "0x2B-bin",
         "repo": "snapsr",
+        "type": "github"
+      }
+    },
+    "sonora": {
+      "inputs": {
+        "crane": "crane",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1795807249,
+        "narHash": "sha256-yKkvpZHx1dej0amQrV68MIJMQd1DnVt3YiwBmIC54Uc=",
+        "owner": "sonorahq",
+        "repo": "sonora",
+        "rev": "9eb2f31f384411c1e131b476fb73e981de17f2b0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sonorahq",
+        "repo": "sonora",
         "type": "github"
       }
     },

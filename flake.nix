@@ -23,8 +23,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    spicetify-nix =  {
+    spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    sonora = {
+      url = "github:sonorahq/sonora";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
