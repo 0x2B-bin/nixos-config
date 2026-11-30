@@ -10,6 +10,7 @@
         vim
         bluez
         nh
+        tack
         git
         zsh
         nushell
