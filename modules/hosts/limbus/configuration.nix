@@ -51,6 +51,8 @@
       options hid_multitouch quirks=0x093A:0x4812:0x0004";
     '';
 
+    boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
+
     networking.hostName = "limbus";
 
     system.stateVersion = "25.05";
