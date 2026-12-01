@@ -22,6 +22,7 @@
         protontricks
         lutris-unwrapped
         sunshine
+        inputs.deadlock-mod-manager.packages."${pkgs.stdenv.hostPlatform.system}".default
       ];
 
       programs = {
