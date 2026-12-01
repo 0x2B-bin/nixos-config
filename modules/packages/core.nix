@@ -33,6 +33,8 @@
         exfatprogs
         rsync
         jq
+        dix
+        dig
         #self.packages."${pkgs.stdenv.hostPlatform.system}".fhs
         gcc
         gnumake
