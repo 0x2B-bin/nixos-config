@@ -33,6 +33,7 @@
         postman
         obs-studio
         spicetify-cli
+        bitwarden-cli
         matugen
         wallust
         qbittorrent
