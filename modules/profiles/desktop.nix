@@ -7,8 +7,8 @@
       desktop-packages
       gaming-profile
       noctalia-greeter 
-      plymouth
       pipewire
+      bootvine
       security-packages
       grub
       fonts
