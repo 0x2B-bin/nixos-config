@@ -5,6 +5,7 @@
       desktop-profile
       distributedBuilds
       jellyfin
+      kavita
       binary-cache-client
     ];
 
