@@ -20,7 +20,7 @@
         })
         lunar-client
         protontricks
-        lutris-unwrapped
+        lutris
         sunshine
         inputs.deadlock-mod-manager.packages."${pkgs.stdenv.hostPlatform.system}".default
       ];
