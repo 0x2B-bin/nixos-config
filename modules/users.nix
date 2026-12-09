@@ -16,6 +16,7 @@
             "networkmanager"
             "wireshark"
             "input"
+            "dialout"
           ];
           openssh.authorizedKeys.keys = [
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBVQPHrA8zT8GJsbr4mR4GEuOR3AqWmhWqfXz/3255ee nate@yorha"
