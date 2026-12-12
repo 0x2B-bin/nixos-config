@@ -10,6 +10,7 @@
       angela-configuration
       angela-hardware
       inputs.home-manager.nixosModules.home-manager
+      inputs.nixos-hardware.nixosModules.raspberry-pi-5
       hm-server-config
       settings
     ];
