@@ -12,6 +12,7 @@
       imports = with self.nixosModules; [
         server-profile
         pihole
+        home-assistant 
         inputs.auc-flake.nixosModules.gitlab-runner
         inputs.auc-flake.nixosModules.git
         inputs.auc-flake.nixosModules.packages
