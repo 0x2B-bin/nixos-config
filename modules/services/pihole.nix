@@ -14,6 +14,10 @@
         dns = {
           listeningMode = "ALL";
           upstreams = [ "9.9.9.9" "1.1.1.1" ];
+          rateLimit = {
+            count = 0;
+            interval = 0;
+          };
         };
       };
     };
