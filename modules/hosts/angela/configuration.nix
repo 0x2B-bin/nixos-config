@@ -15,8 +15,8 @@
       ];
 
       boot.loader.grub.enable = false;
-      boot.loader.generic-extlinux-compatible.enable = true;
-      boot.kernelPackages = pkgs.linuxPackages;
+      boot.loader.raspberry-pi.bootloader = "kernel";
+      #boot.loader.generic-extlinux-compatible.enable = true;
 
       settings = {
         shell = "nushell";

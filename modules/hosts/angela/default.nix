@@ -1,7 +1,7 @@
 { self, inputs, ... }:
 
 {
-  flake.nixosConfigurations.angela = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.angela = inputs.nixos-raspberrypi.lib.nixosSystem {
     specialArgs = {
       inherit inputs;
     };
@@ -10,9 +10,11 @@
       angela-configuration
       angela-hardware
       inputs.home-manager.nixosModules.home-manager
-      inputs.nixos-hardware.nixosModules.raspberry-pi-5
+      #inputs.nixos-hardware.nixosModules.raspberry-pi-5
       hm-server-config
       settings
+
+      inputs.nixos-raspberrypi.nixosModules.raspberry-pi-5.base
     ];
   };
 }

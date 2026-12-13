@@ -15,6 +15,7 @@
     "miku-plymouth": "github:Thang1191/MikuPlymouth",
     "millennium": "github:SteamClientHomebrew/Millennium?dir=packages/nix",
     "nixos-hardware": "github:NixOS/nixos-hardware/master",
+    "nixos-raspberrypi": "github:nvmd/nixos-raspberrypi/main",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "noctalia": "github:noctalia-dev/noctalia",
     "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
@@ -156,6 +157,15 @@
     "rev": "ea392e95934155edf72f1caece1d6ba4d05cbcbb",
     "narHash": "sha256-cwreYPsXjb0jPbE1BJAugOc+xXi4UfH6U3WLJJ3NBdU=",
     "lastModified": 1795958226,
+    "public": true
+  },
+  "nixos-raspberrypi": {
+    "type": "github",
+    "owner": "nvmd",
+    "repo": "nixos-raspberrypi",
+    "rev": "eb0622d0be6e35f00e32e1108eff9a27fe522d84",
+    "narHash": "sha256-TzmaIboyBSDjuXqrJsMbeyI1JTThtmBFGsyyKAr0Fdc=",
+    "lastModified": 1797025040,
     "public": true
   },
   "nixpkgs": {

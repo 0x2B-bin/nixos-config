@@ -16,6 +16,10 @@ url = "github:hercules-ci/flake-parts"
 [inputs.nixos-hardware]
 url = "github:NixOS/nixos-hardware/master"
 
+[inputs.nixos-raspberrypi]
+url = "github:nvmd/nixos-raspberrypi/main"
+exclude_follow = ["nixpkgs"]
+
 [inputs.noctalia]
 url = "github:noctalia-dev/noctalia"
 exclude_follow = ["nixpkgs"]
