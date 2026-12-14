@@ -16,6 +16,7 @@
       xdg
       printing
       android
+      disable-ipv6
     ];
 
     programs.dconf.enable = true;

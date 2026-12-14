@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.home-assistant = {
+  flake.nixosModules.home-assistant = { lib, ... }: {
     services.home-assistant = {
       enable = true;
       extraComponents = [
@@ -7,10 +7,25 @@
         "default_config"
         "esphome"
         "my"
+        "emulated_hue"
         "shopping_list"
         "wled"
         "wiz"
       ];
+
+      config = {
+        default_config = {};
+      };
     };
+
+    services.home-assistant-matter-hub = {
+      enable = true;
+      accessTokenFile = "/var/lib/secrets/home-assistant-matter-hub-token";
+      settings = {
+        homeAssistantUrl = "http://127.0.0.1:8123";
+      };
+    };
+
+    networking.enableIPv6 = lib.mkForce true;
   };
 }
