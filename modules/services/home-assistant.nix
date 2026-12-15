@@ -7,6 +7,8 @@
         "default_config"
         "esphome"
         "my"
+        "google_translate"
+        "wyoming"
         "emulated_hue"
         "shopping_list"
         "wled"
@@ -24,6 +26,13 @@
       settings = {
         homeAssistantUrl = "http://127.0.0.1:8123";
       };
+    };
+
+    services.wyoming.faster-whisper.servers.default = {
+      enable = true;
+      language = "en";
+      model = "tiny-int8";
+      uri = "tcp://127.0.0.1:10300";
     };
 
     networking.enableIPv6 = lib.mkForce true;
