@@ -28,13 +28,6 @@
       };
     };
 
-    services.wyoming.faster-whisper.servers.default = {
-      enable = true;
-      language = "en";
-      model = "tiny-int8";
-      uri = "tcp://127.0.0.1:10300";
-    };
-
     networking.enableIPv6 = lib.mkForce true;
   };
 }
