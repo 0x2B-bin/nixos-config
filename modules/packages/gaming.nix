@@ -9,6 +9,7 @@
         protonplus
         #pcsx2; add back in later, build error
         gamescope
+        mindustry-wayland
         (pkgs.symlinkJoin {
           name = "lunarclient-wrapped";
           paths = [ pkgs.lunar-client ];
