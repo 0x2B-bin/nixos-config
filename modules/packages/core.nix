@@ -12,6 +12,7 @@
         nh
         tack
         git
+        lazygit
         zsh
         nushell
         wget
@@ -26,6 +27,7 @@
         btop
         just
         unzip
+        ncdu
         ripgrep
         tailscale
         rtorrent
