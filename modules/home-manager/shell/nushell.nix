@@ -11,6 +11,7 @@
         sshk = "kitty +kitten ssh";
         ff = "fastfetch";
         po = "poweroff";
+        lg = "lazygit";
       };
 
       configFile.text = ''
