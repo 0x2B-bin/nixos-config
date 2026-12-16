@@ -33,6 +33,7 @@
         postman
         obs-studio
         spicetify-cli
+        imagemagick
         bitwarden-cli
         matugen
         wallust
