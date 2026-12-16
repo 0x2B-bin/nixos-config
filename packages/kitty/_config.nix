@@ -15,6 +15,8 @@ let
     enable_audio_bell no
     tab_bar_edge top
     tab_bar_style powerline
+    tab_title_template "{tab.active_wd.rsplit('/', 1)[-1]}"
+    shell_integration no-title
   '';
 in
 pkgs.writeTextDir "share/kitty/kitty.conf" config
