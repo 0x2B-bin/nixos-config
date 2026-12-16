@@ -2,6 +2,8 @@
   flake.nixosModules.pihole = {
     services.pihole-ftl = {
       enable = true;
+      openFirewallDNS = true;
+      openFirewallWebserver = true;
       lists = [
         {
           url = "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro-onlydomains.txt";
@@ -26,5 +28,6 @@
       enable = true;
       ports = [ "9999s" ];
     };
+    networking.firewall.allowedTCPPorts = [ 9999 ];
   };
 }

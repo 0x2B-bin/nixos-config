@@ -9,6 +9,8 @@
       credentials."token_key" = "/var/lib/kavita/kavita-token-key";
     };
 
+    networking.firewall.allowedTCPPorts = [ 8097 ];
+
     fileSystems."/var/lib/kavita/media" = {
       device = "/home/${config.settings.username}/Books";
       fsType = "none";
