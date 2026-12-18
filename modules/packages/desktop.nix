@@ -12,7 +12,6 @@
         inputs.umbriel.nixosModules.default
         inputs.luciole.nixosModules.default
         inputs.spicetify-nix.nixosModules.default
-        inputs.sonora.nixosModules.default
       ];
 
       environment.systemPackages = with pkgs; [
@@ -20,7 +19,6 @@
         aseprite
         audacity
         nwg-look
-        cinny-desktop
         qFlipper
         obsidian
         networkmanagerapplet
@@ -78,9 +76,6 @@
         noctalia = {
           enable = true;
           recommendedServices.enable = true;
-        };
-        sonora = {
-          enable = true; 
         };
         spicetify = {
           enable = true;

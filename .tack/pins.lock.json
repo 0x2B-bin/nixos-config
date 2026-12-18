@@ -13,7 +13,6 @@
     "import-tree": "github:vic/import-tree",
     "luciole": "github:noctalia-dev/luciole",
     "miku-plymouth": "github:Thang1191/MikuPlymouth",
-    "millennium": "github:SteamClientHomebrew/Millennium",
     "nixos-hardware": "github:NixOS/nixos-hardware/master",
     "nixos-raspberrypi": "github:nvmd/nixos-raspberrypi/main",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
@@ -141,15 +140,6 @@
     "lastModified": 1779711578,
     "public": true
   },
-  "millennium": {
-    "type": "github",
-    "owner": "SteamClientHomebrew",
-    "repo": "Millennium",
-    "rev": "bade779537c7fcd113ac4d5ce10b85210c77a288",
-    "narHash": "sha256-CO6AodZc06WyN5uRIFsnZpL2PmF476MYmWqBQXBnRdE=",
-    "lastModified": 1797537016,
-    "public": true
-  },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
@@ -172,9 +162,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
-    "lastModified": 1795911899,
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+    "lastModified": 1797460341,
     "public": true
   },
   "noctalia": {
