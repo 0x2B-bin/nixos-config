@@ -51,10 +51,6 @@ follows = { home-manager = "home-manager" }
 [inputs.sable-next]
 url = "git+https://git.sable.moe/SableClient/sable-next"
 
-[inputs.millennium]
-url = "github:SteamClientHomebrew/Millennium"
-dir = "packages/nix"
-
 [inputs.ufbt]
 url = "git+https://codeberg.org/0x2B/ufbt-nix.git"
 

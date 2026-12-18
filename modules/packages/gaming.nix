@@ -2,8 +2,6 @@
   flake.nixosModules.gaming-packages =
     { pkgs, inputs, ... }:
     {
-      nixpkgs.overlays = [ inputs.millennium.overlays.default ];
-
       environment.systemPackages = with pkgs; [
         osu-lazer-bin
         protonplus
@@ -29,7 +27,7 @@
       programs = {
         steam = {
           enable = true;
-          package = pkgs.millennium-steam;
+          package = pkgs.steamWithMillennium;
         };
         gamescope.enable = true;
       };

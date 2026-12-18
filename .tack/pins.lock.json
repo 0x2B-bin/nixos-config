@@ -13,7 +13,7 @@
     "import-tree": "github:vic/import-tree",
     "luciole": "github:noctalia-dev/luciole",
     "miku-plymouth": "github:Thang1191/MikuPlymouth",
-    "millennium": "github:SteamClientHomebrew/Millennium?dir=packages/nix",
+    "millennium": "github:SteamClientHomebrew/Millennium",
     "nixos-hardware": "github:NixOS/nixos-hardware/master",
     "nixos-raspberrypi": "github:nvmd/nixos-raspberrypi/main",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
@@ -145,9 +145,9 @@
     "type": "github",
     "owner": "SteamClientHomebrew",
     "repo": "Millennium",
-    "rev": "3b3702aa4838a22dbf7277dbd535d40499f26e4a",
-    "narHash": "sha256-BPZeT1hnHARhoEQwkUjW6WCUC4c7A7tE3Zrh9z76EeQ=",
-    "lastModified": 1795299394,
+    "rev": "bade779537c7fcd113ac4d5ce10b85210c77a288",
+    "narHash": "sha256-CO6AodZc06WyN5uRIFsnZpL2PmF476MYmWqBQXBnRdE=",
+    "lastModified": 1797537016,
     "public": true
   },
   "nixos-hardware": {
