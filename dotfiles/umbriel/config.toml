@@ -368,7 +368,7 @@ enabled = false
 [overview]
 workspace_wallpaper = false
 titles = false
-close_buttons = true
+close_buttons = false
 
 [colors.overview]
 workspace_background = "#FFFFFF00"
