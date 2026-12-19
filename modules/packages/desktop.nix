@@ -19,6 +19,7 @@
         aseprite
         audacity
         nwg-look
+        drawio
         qFlipper
         obsidian
         networkmanagerapplet
