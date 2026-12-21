@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.pihole = {
+  tags = [ "pi-hole" ];
+  module = {
     services.pihole-ftl = {
       enable = true;
       openFirewallDNS = true;

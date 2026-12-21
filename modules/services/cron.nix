@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.cron = {
+  tags = [ "server" ];
+  module = {
     services.cron.enable = true;
   };
 }

@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.jellyfin = { config, ... }: {
+  tags = [ "jellyfin" ];
+  module = { config, ... }: {
     services.jellyfin = {
       enable = true;
       openFirewall = true;

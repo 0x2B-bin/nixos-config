@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.tailscale = {
+  tags = [ "core" ];
+  module = {
     services.tailscale = {
       enable = true;
     };

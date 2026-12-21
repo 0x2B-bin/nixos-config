@@ -1,6 +1,12 @@
-{ self, ... }:
 {
-  flake.nixosModules.desktop-packages =
+  tags = [ "desktop" ];
+  module =
+    {
+      self,
+      pkgs,
+      inputs,
+      ...
+    }:
     { pkgs, inputs, ... }:
     let
       spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};

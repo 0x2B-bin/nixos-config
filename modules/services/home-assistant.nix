@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.home-assistant = { lib, ... }: {
+  tags = [ "home-assistant" ];
+  module = { lib, ... }: {
     services.home-assistant = {
       enable = true;
       openFirewallForComponents = true;
