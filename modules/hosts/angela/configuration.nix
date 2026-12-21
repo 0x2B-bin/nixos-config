@@ -11,7 +11,7 @@
     {
       imports = with self.nixosModules; [
         server-profile
-        home-assistant 
+        home-assistant
       ];
 
       boot.loader.grub.enable = false;

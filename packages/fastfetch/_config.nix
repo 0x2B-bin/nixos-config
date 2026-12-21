@@ -21,7 +21,7 @@
       }
       {
         type = "localip";
-        key =  "  󰩟 IP";
+        key = "  󰩟 IP";
       }
       {
         type = "custom";

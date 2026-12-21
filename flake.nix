@@ -2,15 +2,24 @@
   description = "My NixOS Configuration flake";
   outputs =
     {
-      self
+      self,
     }@args:
     let
-      inputs = (import ./.tack) {
-        overrides = args.tackOverrides or { };
-      } // { inherit self; };
+      inputs =
+        (import ./.tack) {
+          overrides = args.tackOverrides or { };
+        }
+        // {
+          inherit self;
+        };
     in
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
-      imports = [ (inputs.import-tree [ ./modules ./packages ]) ];
+      imports = [
+        (inputs.import-tree [
+          ./modules
+          ./packages
+        ])
+      ];
 
       perSystem = { system, ... }: {
         _module.args.pkgs = import inputs.nixpkgs {

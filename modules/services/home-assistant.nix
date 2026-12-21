@@ -17,7 +17,7 @@
       ];
 
       config = {
-        default_config = {};
+        default_config = { };
       };
     };
 

@@ -1,12 +1,12 @@
 {
-    pkgs,
-    lib,
-    includeTheme ? false,
-    fontFamily ? "JetBrainsMono Nerd Font",
-    opacity ? 0.75
+  pkgs,
+  lib,
+  includeTheme ? false,
+  fontFamily ? "JetBrainsMono Nerd Font",
+  opacity ? 0.75,
 }:
 let
-  config =  ''
+  config = ''
     shell_integration no-rc
     ${lib.optionalString includeTheme "include ~/.config/kitty/theme.conf"}
     background_opacity    ${builtins.toJSON opacity}

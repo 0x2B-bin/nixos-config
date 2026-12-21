@@ -33,7 +33,7 @@
         fsType = "vfat";
       };
 
-      swapDevices = [];
+      swapDevices = [ ];
 
       nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
     };

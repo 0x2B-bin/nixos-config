@@ -15,8 +15,8 @@
               "nate"
             ];
 
-            extra-substituters = [ 
-              "https://noctalia.cachix.org" 
+            extra-substituters = [
+              "https://noctalia.cachix.org"
               "https://sonora.cachix.org"
               "https://nixos-raspberrypi.cachix.org"
             ];

@@ -8,8 +8,11 @@
           pkgs.xdg-desktop-portal-gtk
         ];
         config.common = {
-          default = [ "gtk" ];  
-          "org.freedesktop.impl.portal.FileChooser" = [ "luciole" "gtk" ];
+          default = [ "gtk" ];
+          "org.freedesktop.impl.portal.FileChooser" = [
+            "luciole"
+            "gtk"
+          ];
         };
       };
       mime.defaultApplications = {

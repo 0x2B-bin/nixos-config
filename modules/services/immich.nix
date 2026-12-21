@@ -1,4 +1,3 @@
-
 {
   flake.nixosModules.immich = { config, ... }: {
     services.immich = {

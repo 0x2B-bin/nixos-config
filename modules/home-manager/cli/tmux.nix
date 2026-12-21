@@ -7,13 +7,13 @@
           enable = true;
           plugins = with pkgs.tmuxPlugins; [
             /*
-            {
-              plugin = tokyo-night-tmux;
-              extraConfig = ''
-                set -g @tokyo-night-tmux_theme storm
-                set -g @tokyo-night-tmux_transparent 1
-              '';
-            }
+              {
+                plugin = tokyo-night-tmux;
+                extraConfig = ''
+                  set -g @tokyo-night-tmux_theme storm
+                  set -g @tokyo-night-tmux_transparent 1
+                '';
+              }
             */
             {
               plugin = mode-indicator;

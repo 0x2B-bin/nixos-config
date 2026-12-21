@@ -12,7 +12,7 @@
       imports = with self.nixosModules; [
         server-profile
         pihole
-        home-assistant 
+        home-assistant
         inputs.auc-flake.nixosModules.gitlab-runner
         inputs.auc-flake.nixosModules.git
         inputs.auc-flake.nixosModules.packages
@@ -37,7 +37,7 @@
         "net.core.wmem_max" = 26214400;
       };
 
-      users.users.${config.settings.username}= {
+      users.users.${config.settings.username} = {
         extraGroups = [ "developer" ];
         linger = true;
       };

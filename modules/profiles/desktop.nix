@@ -6,7 +6,7 @@
       common-profile
       desktop-packages
       gaming-profile
-      noctalia-greeter 
+      noctalia-greeter
       pipewire
       bootvine
       security-packages

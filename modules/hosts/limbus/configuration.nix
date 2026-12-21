@@ -25,10 +25,10 @@
       prime = {
         sync.enable = true;
         /*
-        offload = {
-          enable = true;
-          enableOffloadCmd = true;
-        };
+          offload = {
+            enable = true;
+            enableOffloadCmd = true;
+          };
         */
         nvidiaBusId = "PCI:195@0:0:0";
         amdgpuBusId = "PCI:194@0:0:0";

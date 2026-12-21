@@ -6,6 +6,9 @@
     ];
 
     #virtualisation.kvm.enable = true;
-    users.users.${config.settings.username}.extraGroups = [ "kvm" "adbusers" ];
+    users.users.${config.settings.username}.extraGroups = [
+      "kvm"
+      "adbusers"
+    ];
   };
 }
