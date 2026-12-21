@@ -14,6 +14,7 @@
         "shopping_list"
         "wled"
         "wiz"
+        "tplink"
       ];
 
       config = {
