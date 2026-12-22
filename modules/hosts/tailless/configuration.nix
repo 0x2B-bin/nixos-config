@@ -1,19 +1,7 @@
-{ self, ... }:
 {
-  flake.nixosModules.tailless-configuration = { pkgs, ... }: {
-    imports = with self.nixosModules; [
-      desktop-profile
-      distributedBuilds
-      jellyfin
-      kavita
-      binary-cache-client
-    ];
-
-    settings = {
-      qylock-theme = "wuwa";
-      shell = "nushell";
-    };
-
+  tags = [ "host:tailless" ];
+  module =
+   { pkgs, ... }: {
     hardware.graphics = {
       enable = true;
       extraPackages = with pkgs; [

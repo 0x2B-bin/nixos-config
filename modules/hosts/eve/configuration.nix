@@ -1,7 +1,6 @@
-{ self, ... }:
-
 {
-  flake.nixosModules.eve-configuration =
+  tags = [ "host:eve" ];
+  module =
     {
       inputs,
       config,
@@ -9,15 +8,6 @@
       ...
     }:
     {
-      imports = with self.nixosModules; [
-        server-profile
-        immich
-      ];
-
-      settings = {
-        shell = "nushell";
-      };
-
       boot.loader.systemd-boot.enable = true;
       boot.supportedFilesystems = [ "zfs" ];
       boot.zfs.devNodes = "/dev/disk/by-id";

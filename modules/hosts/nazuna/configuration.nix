@@ -1,7 +1,6 @@
-{ self, ... }:
-
 {
-  flake.nixosModules.nazuna-configuration =
+  tags = [ "host:nazuna" ];
+  module =
     {
       inputs,
       config,
@@ -9,10 +8,7 @@
       ...
     }:
     {
-      imports = with self.nixosModules; [
-        server-profile
-        pihole
-        home-assistant
+      imports = [
         inputs.auc-flake.nixosModules.gitlab-runner
         inputs.auc-flake.nixosModules.git
         inputs.auc-flake.nixosModules.packages
@@ -40,10 +36,6 @@
       users.users.${config.settings.username} = {
         extraGroups = [ "developer" ];
         linger = true;
-      };
-
-      settings = {
-        shell = "nushell";
       };
 
       boot.kernelPackages = pkgs.linuxPackages;
