@@ -8,13 +8,6 @@
       ...
     }:
     {
-      settings = {
-        qylock-theme = "nier-automata";
-        qylock-sddm-font = ../../../fonts/FOT-Rodin-Pro-DB.otf;
-        grub-theme = inputs.grub-themes.packages.${pkgs.stdenv.hostPlatform.system}.lobo;
-        shell = "nushell";
-      };
-
       hardware.graphics = {
         enable = true;
         enable32Bit = true;

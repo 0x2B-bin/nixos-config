@@ -77,7 +77,7 @@
                     "zsh"
                     "nushell"
                   ];
-                  default = "zsh";
+                  default = "nushell";
                 };
               };
             });
