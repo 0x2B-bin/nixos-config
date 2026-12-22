@@ -1,5 +1,7 @@
 {
-  flake.nixosModules.binary-cache-client = {
+  tags = [ "bcache-client" ];
+  module =
+  { 
     nix.settings = {
       substituters = [
         "http://yorha:5000"

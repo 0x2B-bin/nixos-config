@@ -1,6 +1,7 @@
 {
-  flake.nixosModules.nix-settings =
-    { inputs, ... }:
+  tags = [ "core" ];
+  module = 
+  { inputs, ... }:
     {
       config = {
         nix = {

@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.users =
+  tags = [ "core" ];
+  module =
     {
       config,
       pkgs,

@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.flipper =
+  tags = [ "desktop" ];
+  module =
     { inputs, pkgs, ... }:
     {
       hardware.flipperzero.enable = true;

@@ -1,5 +1,7 @@
 {
-  flake.nixosModules.binary-cache-server = {
+  tags = [ "bcache-server" ];
+  module =
+  { 
     services.nix-serve = {
       enable = true;
       bindAddress = "0.0.0.0";

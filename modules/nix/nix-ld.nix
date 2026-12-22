@@ -1,6 +1,7 @@
 {
-  flake.nixosModules.nix-ld =
-    { pkgs, ... }:
+  tags = [ "core" ];
+  module =
+  { pkgs, ... }:
     {
       programs.nix-ld.enable = true;
       programs.nix-ld.libraries = with pkgs; [

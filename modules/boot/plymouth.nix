@@ -1,6 +1,7 @@
 {
-  flake.nixosModules.plymouth =
-    { pkgs, inputs, ... }:
+  tags = [ "plymouth" ];
+  module =
+  { pkgs, inputs, ... }:
     {
       imports = [ inputs.miku-plymouth.nixosModules.default ];
 

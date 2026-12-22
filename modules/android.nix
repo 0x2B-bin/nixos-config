@@ -1,5 +1,7 @@
 {
-  flake.nixosModules.android = { pkgs, config, ... }: {
+  tags = [];
+  module =
+  { pkgs, config, ... }: {
     environment.systemPackages = with pkgs; [
       android-studio
       android-tools

@@ -1,5 +1,7 @@
 {
-  flake.nixosModules.bootvine = {
+  tags = [ "desktop" ];
+  module =
+  { 
     services.bootvine.enable = true;
   };
 }
