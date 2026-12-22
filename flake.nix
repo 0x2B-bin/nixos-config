@@ -42,6 +42,7 @@
               modulesPath = nixosModulesPath;
               tags = tags;
             }
+            ++ inputs.home-manager.nixosModules.home-manager
             ++ ({ config, ... }: {
               home-manager = {
                 useGlobalPkgs = true;
