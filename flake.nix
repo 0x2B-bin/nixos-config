@@ -91,8 +91,14 @@
           tags = [ "core" "desktop" "gaming" ];
           specialArgs = {
             inherit inputs;
+            inherit self;
           };
         };
       };
+        
+      packages = builtins.mapAttrs (system: pkgs: {
+        kitty = (import ./packages/kitty/package.nix pkgs).packages.kitty;
+        fastfetch = (import ./packages/fastfetch/package.nix pkgs).packages.fastfetch;
+      }) inputs.nixpkgs.legacyPackages;
     };
 }
