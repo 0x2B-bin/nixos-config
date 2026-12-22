@@ -12,18 +12,86 @@
         // {
           inherit self;
         };
-    in
-    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
-      imports = [
-        (inputs.import-tree [
-          ./modules
-          ./packages
-        ])
-      ];
+      fiterTaggedModules =
+        { modulesPath, tags }:
+        let
+          moduleFilesPath =
+            inputs.nixpkgs.lib.filesystem.listFilesRecursive modulesPath
+            |> builtins.filter (path: inputs.nixpkgs.lib.strings.hasSuffix ".nix" path);
+          filteredModules = builtins.concatMap (
+            modulePath:
+            let
+              e = import modulePath;
+            in
+            if builtins.any (x: builtins.elem x e.tags) tags then [ e.module ] else [ ]
+          ) moduleFilesPath;
+        in
+        filteredModules;
 
-      perSystem = { system, ... }: {
-        _module.args.pkgs = import inputs.nixpkgs {
-          inherit system;
+      mkHost =
+        {
+          nixosModulesPath,
+          homeModulesPath,
+          tags,
+          specialArgs ? {}
+        }:
+        inputs.nixpkgs.lib.nixosSystem {
+          specialArgs = specialArgs;
+          modules =
+            fiterTaggedModules {
+              modulesPath = nixosModulesPath;
+              tags = tags;
+            }
+            ++ ({ config, ... }: {
+              home-manager = {
+                useGlobalPkgs = true;
+                useUserPackages = true;
+
+                users."${config.settings.username}" = {
+                  home = {
+                    username = config.settings.username;
+                    homeDirectory = "";
+                    stateVersion = "25.05";
+                  };
+                  imports = fiterTaggedModules {
+                    modulesPath = homeModulesPath;
+                    tags = tags;
+                  };
+                };
+              };
+            })
+            ++ ({ pkgs, ... }: {
+              options.settings = {
+                username = pkgs.lib.mkOption {
+                  type = pkgs.lib.types.str;
+                  default = "nate";
+                };
+
+                grub-theme = pkgs.lib.mkOption {
+                  type = pkgs.lib.types.package;
+                  default = inputs.grub-themes.packages.${pkgs.stdenv.hostPlatform.system}.yorha;
+                };
+
+                shell = pkgs.lib.mkOption {
+                  type = pkgs.lib.types.enum [
+                    "zsh"
+                    "nushell"
+                  ];
+                  default = "zsh";
+                };
+              };
+            });
+        };
+    in
+    {
+      nixosConfigurations = {
+        limbus = mkHost {
+          nixosModulesPath = ./modules;
+          homeModulesPath = ./home-manager;
+          tags = [ "core" "desktop" "gaming" ];
+          specialArgs = {
+            inherit inputs;
+          };
         };
       };
     };
