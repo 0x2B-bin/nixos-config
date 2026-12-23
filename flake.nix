@@ -83,26 +83,43 @@
               };
             }) ];
         };
-    in
-    {
-      nixosConfigurations = {
-        limbus = mkHost {
+        common = {
           nixosModulesPath = ./modules;
           homeModulesPath = ./home-manager;
-          tags = [ "host:limbus" "core" "desktop" "gaming" "security" "disable-ipv6" ];
           specialArgs = {
             inherit inputs;
             inherit self;
           };
         };
+    in
+    {
+      nixosConfigurations = {
+        limbus = mkHost {
+          inherit common;
+          tags = [ "host:limbus" "core" "desktop" "gaming" "security" "disable-ipv6" ];
+        };
         yorha = mkHost {
-          nixosModulesPath = ./modules;
-          homeModulesPath = ./home-manager;
+          inherit common;
           tags = [ "host:yorha" "core" "desktop" "security" "disbale-ipv6" "gaming" ];
-          specialArgs = {
-            inherit inputs;
-            inherit self;
-          };
+        };
+        tailless = mkHost {
+          inherit common;
+          tags = [ "host:tailless" "core" "desktop" "disbale-ipv6" "jellyfin" "kavita" ];
+        };
+        oracle = mkHost {
+          inherit common;
+          tags = [ "host:oracle" "core" "desktop" "disbale-ipv6" ];
+        };
+        nazuna = mkHost {
+          inherit common;
+          tags = [ "host:nazuna" "core" "server" "home-assistant" "pihole" ];
+        };
+        eve = mkHost {
+          inherit common;
+          tags = [ "host:eve" "core" "server" "immich" ];
+        };
+        angela = mkHost {
+          tags = [ "host:angela" "core" "server" ];
         };
       };
         

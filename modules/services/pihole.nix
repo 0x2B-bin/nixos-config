@@ -1,5 +1,5 @@
 {
-  tags = [ "pi-hole" ];
+  tags = [ "pihole" ];
   module = {
     services.pihole-ftl = {
       enable = true;
