@@ -6,6 +6,7 @@
       openFirewallForComponents = true;
       extraComponents = [
         "analytics"
+        "automation"
         "default_config"
         "esphome"
         "my"
@@ -20,6 +21,9 @@
 
       config = {
         default_config = { };
+        "automation ui" = "!include automations.yaml";
+        "scene ui" = "!include scenes.yaml";
+        "script ui" = "!include scripts.yaml";
       };
     };
 
