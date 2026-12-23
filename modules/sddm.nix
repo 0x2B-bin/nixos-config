@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.sddm =
+  tags = [];
+  module =
     {
       pkgs,
       config,

@@ -1,5 +1,6 @@
 {
-  flake.homeModules.nushell = {
+  tags = [ "core" ];
+  module = {
     programs.nushell = {
       enable = true;
       loadSessionVariables = true;

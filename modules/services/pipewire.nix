@@ -1,6 +1,6 @@
-{ ... }:
 {
-  flake.nixosModules.pipewire = {
+  tags = [ "desktop" ];
+  module = {
     services.pipewire = {
       enable = true;
       pulse.enable = true;

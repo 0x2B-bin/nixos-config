@@ -1,7 +1,7 @@
-{ self, ... }:
 {
-  flake.nixosModules.grub =
-    { config, ... }:
+  tags = [ "desktop" ];
+  module =
+  { config, ... }:
     {
       config = {
         boot.loader.efi.canTouchEfiVariables = true;

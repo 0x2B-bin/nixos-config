@@ -1,5 +1,6 @@
 {
-  flake.homeModules.rclone =
+  tags = [ "core" ];
+  module =
     { lib, ... }:
     let
       hosts = [

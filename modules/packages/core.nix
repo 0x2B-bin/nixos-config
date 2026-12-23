@@ -1,8 +1,12 @@
-{ self, ... }:
-
 {
-  flake.nixosModules.core-packages =
-    { pkgs, inputs, ... }:
+  tags = [ "core" ];
+  module =
+    {
+      self,
+      pkgs,
+      inputs,
+      ...
+    }:
     {
       nixpkgs.config.allowUnfree = true;
 

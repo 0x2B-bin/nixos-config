@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.kavita = { config, ... }: {
+  tags = [ "kavita" ];
+  module = { config, ... }: {
     services.kavita = {
       enable = true;
       settings = {

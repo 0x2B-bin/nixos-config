@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.gaming-packages =
+  tags = [ "gaming" ];
+  module =
     { pkgs, inputs, ... }:
     {
       environment.systemPackages = with pkgs; [

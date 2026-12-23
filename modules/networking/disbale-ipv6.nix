@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.disable-ipv6 = {
+  tags = [ "disable-ipv6" ];
+  module = {
     environment.etc."gai.conf".text = ''
       precedence ::ffff:0:0/96 100
     '';

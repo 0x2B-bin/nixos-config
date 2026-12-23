@@ -1,17 +1,7 @@
-{ self, ... }:
 {
-  flake.nixosModules.limbus-configuration = { inputs, pkgs, ... }: {
-    imports = with self.nixosModules; [
-      desktop-profile
-      binary-cache-client
-    ];
-
-    settings = {
-      qylock-theme = "enfield";
-      shell = "nushell";
-      grub-theme = inputs.grub-themes.packages.${pkgs.stdenv.hostPlatform.system}.lobo;
-    };
-
+  tags = [ "host:limbus" ];
+  module =
+   { inputs, pkgs, ... }: {
     hardware.graphics.enable = true;
 
     services.xserver.videoDrivers = [

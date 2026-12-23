@@ -2,7 +2,8 @@
 # and may be overwritten by future invocations.  Please make changes
 # to /etc/nixos/configuration.nix instead.
 {
-  flake.nixosModules.yorha-hardware =
+  tags = [ "host:yorha" ];
+  module =
     {
       config,
       lib,

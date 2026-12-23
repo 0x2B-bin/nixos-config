@@ -1,7 +1,6 @@
-{ ... }:
 {
-  flake.homeModules.zsh =
-    { ... }:
+  tags = [ "core" ];
+  module =
     {
       config = {
         programs.zsh = {

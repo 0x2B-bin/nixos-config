@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.security-packages =
+  tags = [ "security" ];
+  module =
     { pkgs, inputs, ... }:
     {
       environment.systemPackages = with pkgs; [

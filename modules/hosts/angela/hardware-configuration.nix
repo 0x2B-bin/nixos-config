@@ -2,7 +2,8 @@
 # and may be overwritten by future invocations.  Please make changes
 # to /etc/nixos/configuration.nix instead.
 {
-  flake.nixosModules.angela-hardware =
+  tags = [ "host:angela" ];
+  module =
     {
       config,
       lib,

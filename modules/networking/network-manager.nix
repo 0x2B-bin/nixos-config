@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.network-manager = {
+  tags = [ "core" ];
+  module = {
     networking.networkmanager = {
       enable = true;
       dns = "default";

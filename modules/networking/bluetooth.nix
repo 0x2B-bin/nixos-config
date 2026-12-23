@@ -1,10 +1,9 @@
 {
-  flake.nixosModules.bluetooth = {
-    config = {
-      hardware.bluetooth = {
-        enable = true;
-        powerOnBoot = true;
-      };
+  tags = [ "desktop" ];
+  module = {
+    hardware.bluetooth = {
+      enable = true;
+      powerOnBoot = true;
     };
   };
 }

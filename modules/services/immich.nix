@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.immich = { config, ... }: {
+  tags = [ "immich" ];
+  module = { config, ... }: {
     services.immich = {
       enable = true;
       database.enable = true;

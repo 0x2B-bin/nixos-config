@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.fonts =
+  tags = [ "core" ];
+  module =
     { pkgs, inputs, ... }:
     {
       fonts.packages = with pkgs; [

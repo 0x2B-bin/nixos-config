@@ -1,5 +1,6 @@
 {
-  flake.nixosModules.xdg = { pkgs, inputs, ... }: {
+  tags = [ "desktop" ];
+  module = { pkgs, inputs, ... }: {
     xdg = {
       portal = {
         enable = true;
