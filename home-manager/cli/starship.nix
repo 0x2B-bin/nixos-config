@@ -1,5 +1,6 @@
 {
-  flake.homeModules.starship = {
+  tags = [ "core" ];
+  module = {
     config = {
       programs.starship.enable = true;
     };

@@ -1,5 +1,6 @@
 {
-  flake.homeModules.btop = {
+  tags = [ "core" ];
+  module = {
     config = {
       programs.btop = {
         enable = true;

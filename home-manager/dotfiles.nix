@@ -1,5 +1,6 @@
 {
-  flake.homeModules.dotfiles =
+  tags = [ "core" ];
+  module =
     { config, ... }:
     let
       dotfiles = config.lib.file.mkOutOfStoreSymlink "/home/nate/nixos-config/dotfiles";

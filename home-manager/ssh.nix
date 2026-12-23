@@ -1,5 +1,6 @@
 {
-  flake.homeModules.ssh-config =
+  tags = [ "core" ];
+  module =
     { osConfig, ... }:
     {
       config = {

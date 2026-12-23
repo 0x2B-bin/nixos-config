@@ -1,5 +1,6 @@
 {
-  flake.homeModules.direnv = {
+  tags = [ "core" ];
+  module = {
     config = {
       programs.direnv = {
         enable = true;

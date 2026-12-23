@@ -42,8 +42,8 @@
               modulesPath = nixosModulesPath;
               tags = tags;
             }
-            ++ inputs.home-manager.nixosModules.home-manager
-            ++ ({ config, ... }: {
+            ++ [ inputs.home-manager.nixosModules.home-manager ]
+            ++ [ ({ config, ... }: {
               home-manager = {
                 useGlobalPkgs = true;
                 useUserPackages = true;
@@ -51,7 +51,7 @@
                 users."${config.settings.username}" = {
                   home = {
                     username = config.settings.username;
-                    homeDirectory = "";
+                    homeDirectory = "/home/${config.settings.username}";
                     stateVersion = "25.05";
                   };
                   imports = fiterTaggedModules {
@@ -60,8 +60,8 @@
                   };
                 };
               };
-            })
-            ++ ({ pkgs, ... }: {
+            }) ]
+            ++ [ ({ pkgs, ... }: {
               options.settings = {
                 username = pkgs.lib.mkOption {
                   type = pkgs.lib.types.str;
@@ -70,7 +70,7 @@
 
                 grub-theme = pkgs.lib.mkOption {
                   type = pkgs.lib.types.package;
-                  default = inputs.grub-themes.packages.${pkgs.stdenv.hostPlatform.system}.yorha;
+                  default = inputs.grub-themes.packages.${pkgs.stdenv.hostPlatform.system}.lobo;
                 };
 
                 shell = pkgs.lib.mkOption {
@@ -81,7 +81,7 @@
                   default = "nushell";
                 };
               };
-            });
+            }) ];
         };
     in
     {
@@ -89,7 +89,16 @@
         limbus = mkHost {
           nixosModulesPath = ./modules;
           homeModulesPath = ./home-manager;
-          tags = [ "core" "desktop" "gaming" ];
+          tags = [ "host:limbus" "core" "desktop" "gaming" "security" "disable-ipv6" ];
+          specialArgs = {
+            inherit inputs;
+            inherit self;
+          };
+        };
+        yorha = mkHost {
+          nixosModulesPath = ./modules;
+          homeModulesPath = ./home-manager;
+          tags = [ "host:yorha" "core" "desktop" "security" "disbale-ipv6" "gaming" ];
           specialArgs = {
             inherit inputs;
             inherit self;

@@ -1,5 +1,6 @@
 {
-  flake.homeModules.env = {
+  tags = [ "core" ];
+  module = {
     config = {
       home.sessionVariables = {
         EDITOR = "nvim";

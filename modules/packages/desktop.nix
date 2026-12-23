@@ -1,13 +1,7 @@
 {
   tags = [ "desktop" ];
   module =
-    {
-      self,
-      pkgs,
-      inputs,
-      ...
-    }:
-    { pkgs, inputs, ... }:
+    { self, pkgs, inputs, ... }:
     let
       spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
     in

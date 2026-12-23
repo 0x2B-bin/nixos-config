@@ -1,5 +1,6 @@
 {
-  flake.homeModules.ranger = {
+  tags = [ "core" ];
+  module = {
     programs.ranger = {
       enable = true;
       settings = {

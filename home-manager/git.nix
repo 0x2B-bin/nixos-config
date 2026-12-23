@@ -1,5 +1,6 @@
 {
-  flake.homeModules.git-config = {
+  tags = [ "core" ];
+  module = {
 
     config = {
       programs.git = {

@@ -1,5 +1,6 @@
 {
-  flake.homeModules.tmux =
+  tags = [ "core" ];
+  module =
     { pkgs, ... }:
     {
       config = {
