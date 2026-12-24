@@ -33,9 +33,10 @@
           nixosModulesPath,
           homeModulesPath,
           tags,
-          specialArgs ? {}
+          specialArgs ? {},
+          nixosSystem ? inputs.nixpkgs.lib.nixosSystem,
         }:
-        inputs.nixpkgs.lib.nixosSystem {
+        nixosSystem {
           specialArgs = specialArgs;
           modules =
             fiterTaggedModules {
@@ -94,33 +95,28 @@
     in
     {
       nixosConfigurations = {
-        limbus = mkHost {
-          inherit common;
+        limbus = mkHost (common // {
           tags = [ "host:limbus" "core" "desktop" "gaming" "security" "disable-ipv6" ];
-        };
-        yorha = mkHost {
-          inherit common;
+        });
+        yorha = mkHost (common // {
           tags = [ "host:yorha" "core" "desktop" "security" "disbale-ipv6" "gaming" ];
-        };
-        tailless = mkHost {
-          inherit common;
+        });
+        tailless = mkHost (common // {
           tags = [ "host:tailless" "core" "desktop" "disbale-ipv6" "jellyfin" "kavita" ];
-        };
-        oracle = mkHost {
-          inherit common;
+        });
+        oracle = mkHost (common // {
           tags = [ "host:oracle" "core" "desktop" "disbale-ipv6" ];
-        };
-        nazuna = mkHost {
-          inherit common;
+        });
+        nazuna = mkHost (common // {
           tags = [ "host:nazuna" "core" "server" "home-assistant" "pihole" ];
-        };
-        eve = mkHost {
-          inherit common;
+        });
+        eve = mkHost (common // {
           tags = [ "host:eve" "core" "server" "immich" ];
-        };
-        angela = mkHost {
+        });
+        angela = mkHost (common // {
           tags = [ "host:angela" "core" "server" ];
-        };
+          nixosSystem = inputs.nixos-raspberrypi.lib.nixosSystem;
+        });
       };
         
       packages = builtins.mapAttrs (system: pkgs: {
