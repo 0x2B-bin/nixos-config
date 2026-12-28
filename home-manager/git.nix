@@ -8,7 +8,7 @@
 
         settings = {
           user = {
-            email = "nhagan345@gmail.com";
+            email = "git@0x2b.dev";
             name = "0x2B";
           };
 
