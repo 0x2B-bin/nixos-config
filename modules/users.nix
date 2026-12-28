@@ -26,6 +26,7 @@
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG6YukiuhBXXI7iVl7jggE4LAnCOqmLK5LZj2v+dpUvk nate@oracle"
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHk3KjRsklgVBpq/iWdf/QmJJS9zcEd+92HJ24fMPlHy nate@nazuna"
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFQhkyRs1cU8k+RO67GIqP6xP8j8w/fb5IkXsXyuHWva nate@eve"
+            "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDoqC+ksn18v66U0K7a5UTsZ75gfRwf94zQ0n3sV4UZU nate@angela"
           ];
         };
       };

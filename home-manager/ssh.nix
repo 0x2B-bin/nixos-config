@@ -16,6 +16,10 @@
           Host codeberg.org
             User git
             IdentityFile ~/.ssh/keys/codeberg
+          
+          Host git.0x2b.dev
+            User forgejo
+            IdentityFile ~/.ssh/keys/git.0x2b.dev
 
           Host acheron
             User ${osConfig.settings.username}
@@ -45,6 +49,10 @@
           Host eve
             User ${osConfig.settings.username}
             IdentityFile ~/.ssh/keys/eve
+
+          Host angela
+            User ${osConfig.settings.username}
+            IdentityFile ~/.ssh/keys/angela
         '';
       };
     };

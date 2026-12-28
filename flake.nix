@@ -114,7 +114,7 @@
           tags = [ "host:eve" "core" "server" "immich" ];
         });
         angela = mkHost (common // {
-          tags = [ "host:angela" "core" "server" ];
+          tags = [ "host:angela" "core" "server" "forgejo" ];
           nixosSystem = inputs.nixos-raspberrypi.lib.nixosSystem;
         });
       };
