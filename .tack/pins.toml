@@ -38,6 +38,9 @@ url = "github:noctalia-dev/umbriel"
 exclude_follow = ["nixpkgs"]
 group = "noctalia-projects"
 
+[inputs.arkvim]
+url = "git+https://codeberg.org/0x2B/arkvim.git"
+
 [inputs.spicetify-nix]
 url = "github:Gerg-L/spicetify-nix"
 

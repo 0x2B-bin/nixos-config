@@ -2,6 +2,7 @@
   "$declared": {
     "anicursors": "github:0x2B-bin/AniCursors",
     "anisync": "git+https://codeberg.org/0x2B/anisync.git",
+    "arkvim": "git+https://codeberg.org/0x2B/arkvim.git",
     "auc-flake": "git+ssh://git@gitlab.com/animeuc/nixos-modules.git",
     "deadlock-mod-manager": "github:deadlock-mod-manager/deadlock-mod-manager",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -43,6 +44,14 @@
     "rev": "89d4198c8e56aedc2a71cc5f435fc4ce7a0c0007",
     "narHash": "sha256-4Gl8zj1H5QbBPgudeJXXfsV20ebhYOhBxpEICH1XdAQ=",
     "lastModified": 1795015372
+  },
+  "arkvim": {
+    "type": "git",
+    "url": "https://codeberg.org/0x2B/arkvim.git",
+    "ref": "HEAD",
+    "rev": "d9918e5ddc3e4bbc4b12623c58cee315b99c991c",
+    "narHash": "sha256-A1GdeBrnqB2WlDp2bWqA3A0+DjBbqRbSde3Dz8Tzkqo=",
+    "lastModified": 1798303497
   },
   "auc-flake": {
     "type": "git",
