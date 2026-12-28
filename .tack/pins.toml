@@ -1,5 +1,5 @@
 [all_follow]
-nixpkgs = ["nixpkgs"]
+nixpkgs = ["nixpkgs", "nixpkgs-lib"]
 
 [inputs.nixpkgs]
 url = "github:NixOS/nixpkgs/nixos-unstable"
@@ -37,6 +37,9 @@ group = "noctalia-projects"
 url = "github:noctalia-dev/umbriel"
 exclude_follow = ["nixpkgs"]
 group = "noctalia-projects"
+
+[inputs.arkvim]
+url = "git+https://git.0x2b.dev/0x2B/arkvim.git"
 
 [inputs.spicetify-nix]
 url = "github:Gerg-L/spicetify-nix"

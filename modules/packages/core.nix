@@ -7,6 +7,9 @@
       inputs,
       ...
     }:
+    let 
+      arkvim = inputs.arkvim.packages."${pkgs.stdenv.hostPlatform.system}".default;
+    in
     {
       nixpkgs.config.allowUnfree = true;
 
@@ -17,10 +20,10 @@
         tack
         git
         lazygit
+        arkvim
         zsh
         nushell
         wget
-        neovim
         self.packages."${pkgs.stdenv.hostPlatform.system}".fastfetch
         eza
         proton-vpn-cli
